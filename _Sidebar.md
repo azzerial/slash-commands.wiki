@@ -1,7 +1,5 @@
 <div align="center">
-  <br>
   <img src="https://raw.githubusercontent.com/Azzerial/slash-commands/master/assets/icon.svg" alt="Slash Command icon" width="64">
-  <br>
   <h2>Slash Commands</h2>
 </div>
 
