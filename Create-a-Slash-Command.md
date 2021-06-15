@@ -51,7 +51,7 @@ In the case of the 3 first parameters, only one of them can be set at a time (pe
 // INVALID
 @Slash.Command(
     name = "example",
-    description = "For demonstration purposes only",
+    description = "An invalid command",
     options = { ... },
     subcommands = { ... }
 )
@@ -59,14 +59,14 @@ In the case of the 3 first parameters, only one of them can be set at a time (pe
 // VALID
 @Slash.Command(
     name = "example",
-    description = "For demonstration purposes only",
+    description = "A valid command with options",
     options = { ... }
 )
 
 // VALID
 @Slash.Command(
     name = "example",
-    description = "For demonstration purposes only",
+    description = "A valid command with subcommands",
     subcommands = { ... }
 )
 ```
