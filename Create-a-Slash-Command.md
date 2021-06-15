@@ -51,7 +51,7 @@ In the case of the 3 first parameters, only one of them can be set at a time (pe
 // INVALID
 @Slash.Command(
     name = "example",
-    description = "For demonstration purposes only"
+    description = "For demonstration purposes only",
     options = { ... },
     subcommands = { ... }
 )
@@ -59,14 +59,14 @@ In the case of the 3 first parameters, only one of them can be set at a time (pe
 // VALID
 @Slash.Command(
     name = "example",
-    description = "For demonstration purposes only"
+    description = "For demonstration purposes only",
     options = { ... }
 )
 
 // VALID
 @Slash.Command(
     name = "example",
-    description = "For demonstration purposes only"
+    description = "For demonstration purposes only",
     subcommands = { ... }
 )
 ```
@@ -100,12 +100,12 @@ The options of either a command or a subcommand group are defined as follows:
 subcommands = {
     @Subcommand(
         name = "add",
-        description = "Add a user"
+        description = "Add a user",
         options = { ... }
     ),
     @Subcommand(
         name = "remove",
-        description = "Remove a user"
+        description = "Remove a user",
         options = { ... }
     )
 }
