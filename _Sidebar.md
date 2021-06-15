@@ -10,3 +10,4 @@
 
 * [Create a Slash Command](https://github.com/Azzerial/slash-commands/wiki/Create-a-Slash-Command)
 * [Manage a Slash Command](https://github.com/Azzerial/slash-commands/wiki/Manage-a-Slash-Command)
+* [Slash Command event callback](https://github.com/Azzerial/slash-commands/wiki/Slash-Command-event-callback)
