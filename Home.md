@@ -13,3 +13,4 @@ The [playground](https://github.com/Azzerial/slash-commands/tree/master/playgrou
 ## Guides
 
 * [Create a Slash Command](https://github.com/Azzerial/slash-commands/wiki/Create-a-Slash-Command)
+* [Manage a Slash Command](https://github.com/Azzerial/slash-commands/wiki/Manage-a-Slash-Command)
