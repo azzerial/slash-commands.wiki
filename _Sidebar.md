@@ -7,3 +7,5 @@
 * [Home](https://github.com/Azzerial/slash-commands/wiki)
 
 ### Guides
+
+* [Create a Slash Command](https://github.com/Azzerial/slash-commands/wiki/Create-a-Slash-Command)
