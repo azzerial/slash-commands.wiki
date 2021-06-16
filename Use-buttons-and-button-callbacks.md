@@ -3,7 +3,7 @@ When using buttons, we strongly recommend you to use our `SlashButton` implement
 Overall, the `SlashButton` is used to same way as the regular JDA `Button` but with a few differences and additions:
 
 * instead of defining an id for the button when creating it, you bind the button to a button callback
-* the method `SlashButton#withData(String data)` allows you to set a payload to the button, which can be retrieved in the callback
+* the method `SlashButton#withData(String)` allows you to set a payload to the button, which can be retrieved in the callback
 
 #### Button Callbacks
 
@@ -114,20 +114,20 @@ Compared to regular button payloads, button sessions can hold a lot more data in
 When creating the `Session`, you can customise the timeout and its action:
 
 * `Session#create()` - create a session which expires after 1 minute
-* `Session#create(long timeout, TimeUnit unit)` - create a session which expires after the chosen time
-* `Session#create(long timeout, TimeUnit unit, InteractionHook hook, BiConsumer<InteractionHook, Session> action)` - create a session which expires after the chosen time and triggers an action on timeout
+* `Session#create(long, TimeUnit)` - create a session which expires after the chosen time
+* `Session#create(long, TimeUnit, InteractionHook, BiConsumer<InteractionHook, Session>)` - create a session which expires after the chosen time and triggers an action on timeout
 
 The `Session` class extends the `DataObject` one, so use it to store the variables you need. When creating the `SlashButton` set as its data either:
 
 * `Session#getUuid()` - to bind the session to the button
-* `Session#store(Consumer<DataObject> consumer)` - to bind the session to the button in addition of setting more variables, or overwriting variables, for this button only
+* `Session#store(Consumer<DataObject>)` - to bind the session to the button in addition of setting more variables, or overwriting variables, for this button only
 
-> **Note:** Using the `Session#store(Consumer<DataObject> consumer)` helps you to set variables for some buttons only. For example, you could have 2 buttons asking if the person is a male or female and have the variable `gender=male` or `gender=female` set depending on the button clicked.
+> **Note:** Using the `Session#store(Consumer<DataObject>)` helps you to set variables for some buttons only. For example, you could have 2 buttons asking if the person is a male or female and have the variable `gender=male` or `gender=female` set depending on the button clicked.
 
 When retrieving a `Session`, you can either:
 
-* `Session#load(String id)` - load a session and destroy it afterwards
-* `Session#renew(String id)` - load a session and reset its timeout
+* `Session#load(String)` - load a session and destroy it afterwards
+* `Session#renew(String)` - load a session and reset its timeout
 
 Taking the previous example, using a `Session` would look like:
 
