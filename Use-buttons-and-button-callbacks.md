@@ -181,7 +181,7 @@ public class PingCommand {
         session.put("counter", counter); // updated the refresh counter
 
         event.deferEdit()
-            .setContent("pong! (refreshed x" + counter + ")")
+            .setContent("pong! (refreshed " + counter + " time" + (counter == 1 ? "": "s") + ")")
             .setActionRow(
                 SlashButton.primary("ping.refresh", "Refresh")
                     .withData(session.getUuid())
