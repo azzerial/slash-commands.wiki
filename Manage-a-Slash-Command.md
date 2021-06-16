@@ -61,6 +61,7 @@ slash.getCommand("global_command").upsertGlobal();
 
 // bot support guild commands
 final Guild supportGuild = ...;
+
 slash.getCommand("ping_command").upsertGuild(supportGuild);
 slash.getCommand("restart_command").upsertGuild(supportGuild);
 
