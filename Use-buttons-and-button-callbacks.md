@@ -55,7 +55,7 @@ Here is an updated version of the previous example with the use of the `Buffer.W
 > **Note:** Payloads are persistent meaning that as long as the code related to the button hasn't been changed, the interaction will always work even after restarting the bot!
 
 ```java
-@Slash.Tag("ping")
+@Slash.Tag("ping_command")
 @Slash.Command(
     name = "ping",
     description = "Check if the application is online"
@@ -132,7 +132,7 @@ When retrieving a `Session`, you can either:
 Taking the previous example, using a `Session` would look like:
 
 ```java
-@Slash.Tag("ping")
+@Slash.Tag("ping_command")
 @Slash.Command(
     name = "ping",
     description = "Check if the application is online"
