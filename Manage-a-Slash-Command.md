@@ -4,10 +4,10 @@ Once you have [created a Slash Command](https://github.com/Azzerial/slash-comman
 
 When creating the `SlashClient`, you can register as many commands as you wish. In order do so, add the commands you want to register to the `SlashClientBuilder` using either:
 
-* `SlashClientBuilder#addCommand(Object command)` - to register command one by one
-* `SlashClientBuilder#addCommands(Object... commands)` - if you prefer registering commands in bulk
+* `SlashClientBuilder#addCommand(Object)` - to register command one by one
+* `SlashClientBuilder#addCommands(Object...)` - if you prefer registering commands in bulk
 
-> **Tip:** You can use call the `#addCommands` multiple time to group the commands you are registrating. This helps in organising the code visually.  
+> **Tip:** You can use call the `SlashClientBuilder#addCommands(Object...)` multiple time to group the commands you are registering. This helps in organising the code visually.  
 
 Here is an example:
 
@@ -42,16 +42,16 @@ You can now decide what to do with the command:
 
 * upsert (update or insert) a command
   * `SlashCommand#upsertGlobal()` - add a command globally
-  * `SlashCommand#upsertGuild(Guild guild)` - add a command to a guild
+  * `SlashCommand#upsertGuild(Guild)` - add a command to a guild
 * delete a command
   * `SlashCommand#deleteGlobal()` - delete a command added globally
-  * `SlashCommand#deleteGuild(Guild guild)` - delete a command added to a guild
+  * `SlashCommand#deleteGuild(Guild)` - delete a command added to a guild
 * retrieve a [command privileges](https://ci.dv8tion.net/job/JDA/javadoc/net/dv8tion/jda/api/interactions/commands/privileges/CommandPrivilege.html)
-  * `SlashCommand#retrieveGlobalPrivileges(Guild guild)` - retrieve the command privileges of a guild (for commands added globally)
-  * `SlashCommand#retrieveGuildPrivileges(Guild guild)` - retrieve the command privileges of a guild (for commands added to guilds)
+  * `SlashCommand#retrieveGlobalPrivileges(Guild)` - retrieve the command privileges of a guild (for commands added globally)
+  * `SlashCommand#retrieveGuildPrivileges(Guild)` - retrieve the command privileges of a guild (for commands added to guilds)
 * update a [command privileges](https://ci.dv8tion.net/job/JDA/javadoc/net/dv8tion/jda/api/interactions/commands/privileges/CommandPrivilege.html)
-  * `SlashCommand#updateGlobalPrivileges(Guild guild, CommandPrivilege... privileges)` - update the command privileges of a guild (for commands added globally)
-  * `SlashCommand#updateGuildPrivileges(Guild guild, CommandPrivilege... privileges)` - update the command privileges of a guild (for commands added to guilds)
+  * `SlashCommand#updateGlobalPrivileges(Guild, CommandPrivilege...)` - update the command privileges of a guild (for commands added globally)
+  * `SlashCommand#updateGuildPrivileges(Guild, CommandPrivilege...)` - update the command privileges of a guild (for commands added to guilds)
 
 Taking the example from before, we would want to do something like:
 
