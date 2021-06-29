@@ -50,6 +50,16 @@ When using payloads, we recommend using the `Buffer.Writer` class to write the p
 
 > **Note:** The maximum size for the button payload is of 96 characters and not 100 characters as the 4 first characters are used to bind the button to its callback.
 
+The `Buffer.Writer` works the following way:
+
+* `new Buffer.Writer()` or `Buffer.Writer#create()` to create a new instance
+* when writing data with the `Buffer.Writer#write(int, ?)` you need to specify the maximum size allocated to the data
+
+And the `Buffer.Reader`:
+
+* `new Buffer.Reader(String)` or `Buffer.Reader#of(String)` to create a new instance, where the string is the button's id
+* then call `Buffer.Reader#read(int)` to read the next n characters and get the data in the wanted type
+
 Here is an updated version of the previous example with the use of the `Buffer.Writer` and `Buffer.Reader` classes to create payloads.
 
 > **Note:** Payloads are persistent meaning that as long as the code related to the button hasn't been changed, the interaction will always work even after restarting the bot!
